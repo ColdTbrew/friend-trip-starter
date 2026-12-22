@@ -1,0 +1,50 @@
+{
+  "name": "friend-trip-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "pack": "node scripts/pack.mjs",
+    "db:init:local": "wrangler d1 migrations apply DB --local",
+    "db:init:remote": "wrangler d1 migrations apply DB --remote",
+    "test": "tsx src/lib/ics.test.ts && tsx src/lib/trip.test.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-start": "^1.170.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "maplibre-gl": "^5.0.0",
+    "radix-ui": "^1.8.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.1",
+    "vaul": "^1.1.2"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.70.2",
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.5.4",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "tw-animate-css": "^1.3.0",
+    "typescript": "^5.8.0",
+    "vite": "^8.0.14",
+    "wrangler": "^4.169.1"
+  },
+  "allowScripts": {
+    "workerd@1.20261123.1": true,
+    "workerd@1.20261127.1": true,
+    "esbuild@0.28.2": true,
+    "sharp@0.35.5": true
+  },
+  "license": "MIT"
+}

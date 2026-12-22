@@ -1,0 +1,66 @@
+{
+  "schedule": {
+    "items": [
+      { "id": "outbound", "flight": 0, "day": 1 },
+      { "id": "train", "day": 1, "start": "12:00", "end": "13:00", "title": "공항급행으로 시내 이동", "cat": "이동", "place": "간사이공항 → 난바역", "memo": "역에서 교통카드 충전" },
+      { "id": "lunch", "day": 1, "start": "13:15", "end": "14:15", "title": "시장 점심", "cat": "관광·식사", "place": "구로몬 시장" },
+      { "id": "checkin", "day": 1, "title": "숙소 체크인", "cat": "숙소", "hotel": "checkIn" },
+      { "id": "canal", "day": 1, "start": "18:00", "end": "20:00", "title": "강변 산책과 저녁", "cat": "관광·식사", "place": "도톤보리" },
+      { "id": "castle", "day": 2, "start": "09:30", "end": "12:00", "title": "천수각 관람", "cat": "관광·식사", "place": "오사카성" },
+      { "id": "park", "day": 2, "start": "14:00", "end": "16:00", "title": "장미 정원과 커피", "cat": "관광·식사", "place": "나카노시마 공원" },
+      { "id": "dinner", "day": 2, "start": "18:00", "title": "맛집 투표 1위에서 저녁", "cat": "관광·식사", "place": "난바" },
+      { "id": "shops", "day": 3, "start": "11:00", "end": "14:00", "title": "쇼핑과 브런치", "cat": "관광·식사", "place": "신사이바시" },
+      { "id": "sunset", "day": 3, "start": "17:30", "end": "19:00", "title": "전망대에서 일몰 보기", "cat": "관광·식사", "place": "우메다 스카이 빌딩" },
+      { "id": "checkout", "day": 4, "title": "숙소 체크아웃", "cat": "숙소", "hotel": "checkOut" },
+      { "id": "return-train", "day": 4, "start": "13:00", "end": "14:00", "title": "공항으로 이동", "cat": "이동", "place": "난바역 → 간사이공항" },
+      { "id": "inbound", "flight": 1, "day": 4 }
+    ]
+  },
+  "places": {
+    "items": [
+      { "id": "market", "name": "구로몬 시장", "lat": 34.665, "lng": 135.506, "memo": "시장 먹거리 구경" },
+      { "id": "canal", "name": "도톤보리", "lat": 34.669, "lng": 135.502, "memo": "저녁 산책" },
+      { "id": "castle", "name": "오사카성", "lat": 34.6873, "lng": 135.526, "tag": "건축", "memo": "천수각과 공원" },
+      { "id": "garden", "name": "나카노시마 공원", "lat": 34.692, "lng": 135.508, "tag": "계절 행사", "memo": "봄꽃 산책" },
+      { "id": "shops", "name": "신사이바시", "lat": 34.675, "lng": 135.501, "memo": "쇼핑 거리" },
+      { "id": "tower", "name": "우메다 스카이 빌딩", "lat": 34.705, "lng": 135.49, "tag": "건축", "memo": "일몰 전망" }
+    ]
+  },
+  "checklist": {
+    "items": [
+      { "id": "c1", "text": "항공편과 숙소 일정 맞춰 보기", "done": true },
+      { "id": "c2", "text": "공항에서 시내까지 가는 길 확인하기", "done": true },
+      { "id": "c3", "text": "여행자 보험과 로밍 준비하기", "done": false },
+      { "id": "c4", "text": "오프라인 지도 내려받기", "done": false },
+      { "id": "c5", "text": "첫날 저녁 후보에 투표하기", "done": false }
+    ]
+  },
+  "expenses": {
+    "items": [
+      { "id": "e1", "item": "왕복 항공권 2인", "amount": 420000, "currency": "base", "payer": 0, "split": "both" },
+      { "id": "e2", "item": "숙소 트윈룸", "amount": 306000, "currency": "base", "payer": 1, "split": "both" },
+      { "id": "e3", "day": 1, "item": "공항급행 열차", "amount": 2000, "payer": 1, "split": "both" },
+      { "id": "e4", "day": 1, "item": "시장 초밥 점심", "amount": 3400, "payer": 0, "split": "both" },
+      { "id": "e5", "day": 1, "item": "편의점 생수", "amount": 240, "payer": 1, "split": "both" },
+      { "id": "e6", "day": 2, "item": "천수각 입장권", "amount": 2400, "payer": 0, "split": "both" },
+      { "id": "e7", "day": 2, "item": "카페 말차 라테", "amount": 650, "payer": 0, "split": 1 },
+      { "id": "e8", "day": 2, "item": "저녁 오코노미야키", "amount": 3800, "payer": 1, "split": "both" },
+      { "id": "e9", "day": 3, "item": "기념품 엽서", "amount": 800, "payer": 0, "split": 0 },
+      { "id": "e10", "day": 3, "item": "전망대 입장료", "amount": 4000, "payer": 1, "split": "both" },
+      { "id": "e11", "day": 3, "item": "편의점 야식", "amount": 580, "payer": 1, "split": 1 },
+      { "id": "e12", "day": 4, "item": "공항행 열차", "amount": 2000, "payer": 0, "split": "both" },
+      { "id": "e13", "day": 4, "item": "공항 카페", "amount": 1100, "payer": 1, "split": "both" }
+    ]
+  },
+  "restaurants": { "items": [], "custom": [] },
+  "packing": { "items": ["충전기", "멀티 어댑터", "편한 운동화", "접이식 우산"] },
+  "phrases": {
+    "items": [
+      { "id": "hello", "ko": "안녕하세요", "ja": "こんにちは", "reading": "곤니치와" },
+      { "id": "two", "ko": "두 명이에요", "ja": "二人です", "reading": "후타리데스" },
+      { "id": "menu", "ko": "추천 메뉴가 뭐예요?", "ja": "おすすめは何ですか", "reading": "오스스메와 난데스카" },
+      { "id": "thanks", "ko": "감사합니다", "ja": "ありがとうございます", "reading": "아리가토 고자이마스" }
+    ]
+  },
+  "learn": { "items": [] }
+}

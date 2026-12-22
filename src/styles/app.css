@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.9rem;
+  --background: oklch(0.985 0.004 80);
+  --foreground: oklch(0.18 0.02 270);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.02 270);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.02 270);
+  --primary: oklch(0.58 0.2 15);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.96 0.01 270);
+  --secondary-foreground: oklch(0.25 0.02 270);
+  --muted: oklch(0.955 0.006 270);
+  --muted-foreground: oklch(0.52 0.02 270);
+  --accent: oklch(0.95 0.02 15);
+  --accent-foreground: oklch(0.3 0.08 15);
+  --destructive: oklch(0.58 0.22 27);
+  --border: oklch(0.91 0.008 270);
+  --input: oklch(0.9 0.008 270);
+  --ring: oklch(0.58 0.2 15);
+  --c-move: oklch(0.6 0.17 250);
+  --c-air: oklch(0.55 0.2 295);
+  --c-stay: oklch(0.6 0.14 160);
+  --c-fun: oklch(0.68 0.17 50);
+  --c-etc: oklch(0.6 0.02 270);
+}
+.dark {
+  --background: oklch(0.16 0.012 270);
+  --foreground: oklch(0.96 0.005 270);
+  --card: oklch(0.205 0.014 270);
+  --card-foreground: oklch(0.96 0.005 270);
+  --popover: oklch(0.22 0.014 270);
+  --popover-foreground: oklch(0.96 0.005 270);
+  --primary: oklch(0.68 0.19 15);
+  --primary-foreground: oklch(0.16 0.01 270);
+  --secondary: oklch(0.27 0.014 270);
+  --secondary-foreground: oklch(0.96 0.005 270);
+  --muted: oklch(0.26 0.012 270);
+  --muted-foreground: oklch(0.7 0.015 270);
+  --accent: oklch(0.3 0.04 15);
+  --accent-foreground: oklch(0.95 0.02 15);
+  --destructive: oklch(0.65 0.2 25);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.68 0.19 15);
+  --c-move: oklch(0.66 0.15 250);
+  --c-air: oklch(0.65 0.17 295);
+  --c-stay: oklch(0.68 0.13 160);
+  --c-fun: oklch(0.74 0.15 55);
+}
+
+@theme inline {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-move: var(--c-move);
+  --color-air: var(--c-air);
+  --color-stay: var(--c-stay);
+  --color-fun: var(--c-fun);
+  --color-etc: var(--c-etc);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; -webkit-tap-highlight-color: transparent; }
+  html { @apply bg-background; }
+  body { @apply bg-background text-foreground antialiased; font-feature-settings: "tnum" 0; word-break: keep-all; overflow-wrap: anywhere; }
+  /* Mobile: no horizontal page scroll. Grid/flex items default to min-width:auto, so a
+     nowrap child (e.g. .truncate expense titles) makes the implicit `auto` track grow to
+     its full text width and widens the whole page. Let tracks shrink to the container. */
+  .grid > * { min-width: 0; }
+  /* Safety net only; the real fixes are the min-width rules above. */
+  html, body { overflow-x: clip; }
+}
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+.pt-safe { padding-top: env(safe-area-inset-top); }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+.maplibregl-popup-content { border-radius: 14px !important; padding: 10px 12px !important; background: var(--popover) !important; color: var(--popover-foreground); box-shadow: 0 8px 24px rgb(0 0 0 / 0.18) !important; }
+.maplibregl-popup-tip { border-top-color: var(--popover) !important; border-bottom-color: var(--popover) !important; }
+.maplibregl-ctrl-attrib { font-size: 10px; }
+.trip-pin { all: unset; cursor: pointer; display: block; position: relative; transform-origin: 50% 100%; transition: transform .18s cubic-bezier(.2,.8,.3,1.4); }
+.trip-pin-body { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); margin-bottom: 6px;
+  background: var(--primary); color: var(--primary-foreground); font: 700 13px/1 var(--font-sans); font-variant-numeric: tabular-nums;
+  box-shadow: 0 3px 10px rgb(0 0 0 / .28); border: 2.5px solid #fff; }
+.trip-pin-body > * { transform: rotate(45deg); }
+.trip-pin-hotel { width: 38px; height: 38px; background: var(--c-stay); color: #fff; }
+.trip-pin-food { width: 32px; height: 32px; background: #ea580c; color: #fff; }
+.trip-pin-match { width: 34px; height: 34px; background: #f59e0b; color: #fff; }
+.trip-pin-food-pending { width: 32px; height: 32px; background: #57534e; color: #fff; }
+.trip-pin-gyukatsu { width: 32px; height: 32px; background: #c2410c; color: #fff; font-size: 15px; }
+.trip-pin-event { width: 32px; height: 32px; background: #2563eb; color: #fff; font-size: 15px; }
+.is-active .trip-pin { transform: scale(1.25); }
+.is-active .trip-pin-body { box-shadow: 0 0 0 5px color-mix(in oklch, var(--primary) 30%, transparent), 0 6px 16px rgb(0 0 0 / .3); }
+.dark .trip-pin-body { border-color: oklch(0.25 0.01 270); }

@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "friend-trip-starter",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "./worker/index.js",
+  "observability": { "enabled": true },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "friend-trip-starter", "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID" }
+  ]
+}

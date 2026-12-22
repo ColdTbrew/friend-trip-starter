@@ -1,0 +1,148 @@
+{
+  "items": [
+    {
+      "id": "sample-1",
+      "nameKo": "난바 라멘 (예시)",
+      "nameJa": "",
+      "area": "난바",
+      "category": "라멘",
+      "categoryEmoji": "🍜",
+      "address": "난바",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%9C%EB%B0%94%20%EB%9D%BC%EB%A9%98",
+      "pricePerPerson": {
+        "min": 980,
+        "max": 1480
+      },
+      "menus": [
+        {
+          "name": "쇼유 라멘",
+          "price": 980
+        }
+      ],
+      "hours": "영업시간 확인 필요",
+      "reviewSummary": "도착한 날 가볍게 먹을 따뜻한 국물",
+      "lat": 34.665,
+      "lng": 135.501
+    },
+    {
+      "id": "sample-2",
+      "nameKo": "도톤보리 오코노미야키 (예시)",
+      "nameJa": "",
+      "area": "도톤보리",
+      "category": "오코노미야키",
+      "categoryEmoji": "🥞",
+      "address": "도톤보리",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%ED%86%A4%EB%B3%B4%EB%A6%AC%20%EC%98%A4%EC%BD%94%EB%85%B8%EB%AF%B8%EC%95%BC%ED%82%A4",
+      "pricePerPerson": {
+        "min": 1600,
+        "max": 2100
+      },
+      "menus": [
+        {
+          "name": "해물 오코노미야키",
+          "price": 1600
+        }
+      ],
+      "hours": "영업시간 확인 필요",
+      "reviewSummary": "철판에 두 가지 맛을 구워 나눠 먹기",
+      "lat": 34.669,
+      "lng": 135.503
+    },
+    {
+      "id": "sample-3",
+      "nameKo": "신사이바시 카페·디저트 (예시)",
+      "nameJa": "",
+      "area": "신사이바시",
+      "category": "카페·디저트",
+      "categoryEmoji": "🍰",
+      "address": "신사이바시",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%EC%82%AC%EC%9D%B4%EB%B0%94%EC%8B%9C%20%EC%B9%B4%ED%8E%98%C2%B7%EB%94%94%EC%A0%80%ED%8A%B8",
+      "pricePerPerson": {
+        "min": 750,
+        "max": 1250
+      },
+      "menus": [
+        {
+          "name": "딸기 쇼트케이크",
+          "price": 750
+        }
+      ],
+      "hours": "영업시간 확인 필요",
+      "reviewSummary": "쇼핑 중 잠깐 쉬어 가기",
+      "lat": 34.675,
+      "lng": 135.501
+    },
+    {
+      "id": "sample-4",
+      "nameKo": "우메다 회전초밥 (예시)",
+      "nameJa": "",
+      "area": "우메다",
+      "category": "회전초밥",
+      "categoryEmoji": "🍣",
+      "address": "우메다",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%A9%94%EB%8B%A4%20%ED%9A%8C%EC%A0%84%EC%B4%88%EB%B0%A5",
+      "pricePerPerson": {
+        "min": 2200,
+        "max": 2700
+      },
+      "menus": [
+        {
+          "name": "모둠 초밥",
+          "price": 2200
+        }
+      ],
+      "hours": "영업시간 확인 필요",
+      "reviewSummary": "전망대에 가기 전 이른 저녁",
+      "lat": 34.702,
+      "lng": 135.495
+    },
+    {
+      "id": "sample-5",
+      "nameKo": "난바 타코야키 (예시)",
+      "nameJa": "",
+      "area": "난바",
+      "category": "타코야키",
+      "categoryEmoji": "🐙",
+      "address": "난바",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%9C%EB%B0%94%20%ED%83%80%EC%BD%94%EC%95%BC%ED%82%A4",
+      "pricePerPerson": {
+        "min": 650,
+        "max": 1150
+      },
+      "menus": [
+        {
+          "name": "타코야키 8개",
+          "price": 650
+        }
+      ],
+      "hours": "영업시간 확인 필요",
+      "reviewSummary": "산책하면서 나눠 먹을 간식",
+      "lat": 34.667,
+      "lng": 135.502
+    },
+    {
+      "id": "sample-6",
+      "nameKo": "나카노시마 카페 (예시)",
+      "nameJa": "",
+      "area": "나카노시마",
+      "category": "카페/스페셜티 커피",
+      "categoryEmoji": "☕",
+      "address": "나카노시마",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%98%EC%B9%B4%EB%85%B8%EC%8B%9C%EB%A7%88%20%EC%B9%B4%ED%8E%98",
+      "pricePerPerson": {
+        "min": 700,
+        "max": 1200
+      },
+      "menus": [
+        {
+          "name": "핸드 드립",
+          "price": 700
+        }
+      ],
+      "hours": "영업시간 확인 필요",
+      "reviewSummary": "강변 산책 뒤 커피 한 잔",
+      "lat": 34.691,
+      "lng": 135.507
+    }
+  ]
+}

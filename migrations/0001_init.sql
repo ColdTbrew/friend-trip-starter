@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS sections (
+  name TEXT PRIMARY KEY NOT NULL,
+  data TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS history (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  data TEXT NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS history_by_section ON history (name, id DESC);
